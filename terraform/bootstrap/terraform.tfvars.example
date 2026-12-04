@@ -1,0 +1,4 @@
+# Copier en terraform.tfvars (ignoré par Git) et compléter.
+# OCID du tenancy : grep '^tenancy' ~/.oci/config
+tenancy_ocid        = "ocid1.tenancy.oc1..xxxxxxxxxxxxxxxx"
+budget_alert_emails = "vous@example.com"
